@@ -46,8 +46,6 @@ A selection of repositories that show what I'm learning and building:
 
 | Project | What you'll find |
 | --- | --- |
-| [Mental Health Chat Analyzer](https://github.com/Moukshitha30164/AIML-Project) | A browser-based interface prototype built with HTML, CSS, and JavaScript. The analysis logic is currently a placeholder. |
-| [Hospital Appointment System](https://github.com/Moukshitha30164/Full-stack_project) | A front-end demo with patient and doctor flows. Backend and database integration are future work. |
 | [Operating Systems Hackathon](https://github.com/Moukshitha30164/Operating-Systems_hackathon) | Hackathon project materials for a deadlock detection and recovery simulator. |
 | [Predictive Parser for LL(1) Grammar](https://github.com/Moukshitha30164/KLH-CSE-2026-27-2420030164PredictiveParserforLL1Grammar) | Project abstract and materials related to compiler design. |
 | [AI/ML Labs](https://github.com/Moukshitha30164/AI-ML-LABS) | Hands-on lab and weekly learning work in AI/ML. |
